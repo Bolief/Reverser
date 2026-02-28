@@ -4,4 +4,10 @@ body {
   margin-top: 50px;
   color: blue;
 }
+.container {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
 
